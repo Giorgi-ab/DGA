@@ -1,0 +1,1562 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>DGA — ბრენდბუქი</title>
+<meta name="viewport" content="width=1440">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Noto+Sans+Georgian:wght@400;500;600;700&family=Noto+Serif+Georgian:ital,wght@0,400;0,500;0,600&display=swap" rel="stylesheet">
+
+<script>
+  window.TWEAKS_DEFAULTS = /*EDITMODE-BEGIN*/{
+    "navy": "#09114C",
+    "gray": "#D1D3D4",
+    "ink": "#000000",
+    "paper": "#F4F4F2",
+    "accent": "#FFAC55",
+    "displayFont": "Inter",
+    "monoFont": "IBM Plex Mono"
+  }/*EDITMODE-END*/;
+</script>
+
+<style>
+  :root {
+    --navy: #09114C;
+    --gray: #D1D3D4;
+    --gray-2: #E8E9EA;
+    --ink: #000000;
+    --paper: #F4F4F2;
+    --paper-2: #FAFAF8;
+    --accent: #FFAC55;
+    --display: 'Inter', sans-serif;
+    --mono: 'IBM Plex Mono', monospace;
+    --serif: 'Source Serif 4', serif;
+  }
+
+  * { box-sizing: border-box; }
+
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: var(--paper);
+    font-family: var(--display);
+    color: var(--ink);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .doc {
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 0;
+    background: var(--paper);
+  }
+
+  /* ===== Type ===== */
+  .eyebrow {
+    font-family: var(--mono);
+    font-size: 13px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--ink);
+    opacity: 0.55;
+  }
+  .display {
+    font-family: var(--display);
+    font-weight: 500;
+    line-height: 0.95;
+    letter-spacing: -0.03em;
+    color: var(--navy);
+    margin: 0;
+  }
+  .body-copy {
+    font-family: var(--display);
+    font-size: 16px;
+    line-height: 1.6;
+    color: var(--ink);
+    opacity: 0.78;
+    text-wrap: pretty;
+  }
+
+  /* ===== Section frame ===== */
+  .sec {
+    padding: 88px 96px;
+    border-top: 1px solid rgba(0,0,0,0.08);
+    position: relative;
+  }
+  .sec:first-of-type { border-top: none; }
+  .sec.dark {
+    background: var(--navy);
+    color: var(--paper);
+    border-top: none;
+  }
+  .sec.dark .display { color: var(--paper); }
+  .sec.dark .body-copy { color: var(--paper); opacity: 0.78; }
+  .sec.dark .eyebrow { color: var(--paper); opacity: 0.55; }
+
+  .sec-tag {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    font-family: var(--mono);
+    font-size: 12px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--ink);
+    opacity: 0.55;
+    margin-bottom: 56px;
+    padding-bottom: 14px;
+    border-bottom: 1px solid rgba(0,0,0,0.1);
+  }
+  .sec.dark .sec-tag { color: var(--paper); opacity: 0.55; border-bottom-color: rgba(255,255,255,0.18); }
+  .sec-tag .num b { font-weight: 500; color: var(--navy); }
+  .sec.dark .sec-tag .num b { color: var(--paper); }
+
+  .sec-head {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 80px;
+    align-items: end;
+    margin-bottom: 56px;
+  }
+  .sec-head h2 {
+    font-family: var(--display);
+    font-weight: 500;
+    font-size: 80px;
+    line-height: 0.92;
+    letter-spacing: -0.035em;
+    margin: 0;
+    color: var(--navy);
+  }
+  .sec.dark .sec-head h2 { color: var(--paper); }
+  .sec-head .lede {
+    font-family: var(--display);
+    font-size: 18px;
+    line-height: 1.5;
+    color: var(--ink);
+    opacity: 0.7;
+    max-width: 520px;
+    margin: 0;
+    text-wrap: pretty;
+  }
+  .sec.dark .sec-head .lede { color: var(--paper); opacity: 0.78; }
+
+  /* ===== Logo / mark ===== */
+  .dga-logo {
+    display: inline-flex;
+    align-items: center;
+    color: var(--navy);
+    line-height: 0;
+  }
+  .dga-logo svg {
+    width: auto;
+    height: 1em;
+    color: currentColor;
+  }
+  .dga-logo svg path[fill="#09114C"] { fill: currentColor; }
+  .dga-logo svg path[fill="#FFAC55"] { fill: var(--accent); }
+
+  .dga-logo.size-s { font-size: 32px; }
+  .dga-logo.size-m { font-size: 64px; }
+  .dga-logo.size-l { font-size: 120px; }
+  .dga-logo.size-xl { font-size: 200px; }
+
+  .dga-logo.on-dark { color: var(--paper); }
+  .dga-logo.on-dark svg path[fill="#09114C"] { fill: var(--paper); }
+  .dga-logo.mono-black { color: var(--ink); }
+  .dga-logo.mono-black svg path[fill="#09114C"] { fill: var(--ink); }
+  .dga-logo.mono-black svg path[fill="#FFAC55"] { fill: var(--ink); }
+  .dga-logo.mono-white { color: var(--paper); }
+  .dga-logo.mono-white svg path[fill="#09114C"] { fill: var(--paper); }
+  .dga-logo.mono-white svg path[fill="#FFAC55"] { fill: var(--paper); }
+
+  /* For SVG <use> the fill on inner paths can't be color-overridden via CSS in all browsers,
+     so on-dark needs explicit handling. The on-dark class above already targets SVG paths. */
+
+  /* ===== HERO ===== */
+  .hero {
+    background: var(--navy);
+    color: var(--paper);
+    padding: 96px;
+    min-height: 720px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 64px;
+    align-items: end;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image: radial-gradient(rgba(255,255,255,0.08) 1.5px, transparent 1.5px);
+    background-size: 24px 24px;
+    background-position: 0 0;
+    mask-image: linear-gradient(135deg, transparent 0%, transparent 40%, black 70%);
+    -webkit-mask-image: linear-gradient(135deg, transparent 0%, transparent 40%, black 70%);
+    pointer-events: none;
+  }
+  .hero > * { position: relative; z-index: 1; }
+  .hero .top-meta {
+    position: absolute;
+    top: 96px;
+    left: 96px;
+    right: 96px;
+    display: flex;
+    justify-content: space-between;
+    font-family: var(--mono);
+    font-size: 13px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    opacity: 0.65;
+    z-index: 2;
+  }
+  .hero .title-block {
+    grid-column: 1 / span 2;
+    align-self: end;
+  }
+  .hero h1 {
+    font-family: var(--display);
+    font-weight: 500;
+    font-size: 200px;
+    line-height: 0.86;
+    letter-spacing: -0.045em;
+    margin: 0 0 56px;
+    color: var(--paper);
+  }
+  .hero h1 em {
+    font-family: var(--serif);
+    font-style: italic;
+    font-weight: 400;
+    color: var(--gray);
+  }
+  .hero .meta-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+    border-top: 1px solid rgba(255,255,255,0.2);
+    padding-top: 32px;
+  }
+  .hero .meta-grid .cell {
+    font-family: var(--mono);
+    font-size: 12px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    opacity: 0.7;
+    line-height: 1.6;
+  }
+  .hero .meta-grid .cell b {
+    display: block;
+    font-weight: 500;
+    color: var(--paper);
+    opacity: 1;
+    margin-top: 4px;
+  }
+  .hero .corner-mark {
+    position: absolute;
+    top: 96px;
+    right: 96px;
+    color: var(--paper);
+    z-index: 2;
+  }
+  .hero .corner-mark .dga-logo { font-size: 80px; opacity: 0.95; }
+
+  /* ===== TOC ===== */
+  .toc {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0 64px;
+  }
+  .toc .row {
+    display: grid;
+    grid-template-columns: 36px 1fr auto;
+    gap: 16px;
+    padding: 18px 0;
+    border-bottom: 1px solid rgba(0,0,0,0.1);
+    align-items: baseline;
+  }
+  .toc .row .num { font-family: var(--mono); font-size: 12px; color: var(--navy); opacity: 0.7; letter-spacing: 0.06em; }
+  .toc .row .name { font-family: var(--display); font-weight: 500; font-size: 18px; color: var(--ink); letter-spacing: -0.01em; }
+  .toc .row .pg { font-family: var(--mono); font-size: 11px; color: var(--ink); opacity: 0.5; letter-spacing: 0.06em; }
+
+  /* ===== Logo display ===== */
+  .logo-stage {
+    background: var(--paper-2);
+    border: 1px solid rgba(0,0,0,0.06);
+    border-radius: 6px;
+    padding: 96px;
+    display: grid;
+    place-items: center;
+    min-height: 480px;
+  }
+  .mono-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+  }
+  .mono-cell {
+    aspect-ratio: 1;
+    border-radius: 4px;
+    display: grid;
+    place-items: center;
+    position: relative;
+    border: 1px solid rgba(0,0,0,0.06);
+  }
+  .mono-cell .tag {
+    position: absolute; bottom: 16px; left: 16px;
+    font-family: var(--mono); font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase;
+    opacity: 0.6;
+  }
+  .mono-cell.on-paper { background: var(--paper); }
+  .mono-cell.on-black { background: var(--ink); }
+  .mono-cell.on-black .tag { color: var(--paper); opacity: 0.6; }
+  .mono-cell.on-navy { background: var(--navy); }
+  .mono-cell.on-navy .tag { color: var(--paper); opacity: 0.6; }
+  .mono-cell.on-gray { background: var(--gray); }
+
+  /* ===== Construction ===== */
+  .anatomy {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 64px;
+    align-items: center;
+  }
+  .anatomy .frame {
+    aspect-ratio: 1;
+    border: 1px solid rgba(0,0,0,0.15);
+    background: var(--paper-2);
+    background-image:
+      linear-gradient(rgba(9,17,76,0.07) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(9,17,76,0.07) 1px, transparent 1px);
+    background-size: 6.25% 6.25%;
+    position: relative;
+    display: grid;
+    place-items: center;
+  }
+  .anatomy .frame .clear-zone {
+    position: absolute;
+    inset: 22%;
+    border: 1px dashed var(--navy);
+    opacity: 0.5;
+  }
+  .anatomy .frame .x-marker {
+    position: absolute;
+    font-family: var(--mono);
+    font-size: 11px;
+    color: var(--navy);
+    letter-spacing: 0.06em;
+    background: var(--paper-2);
+    padding: 2px 6px;
+  }
+  .anatomy-spec { font-family: var(--mono); font-size: 13px; line-height: 1.9; }
+  .anatomy-spec .row { display: flex; justify-content: space-between; padding: 12px 0; border-top: 1px solid rgba(0,0,0,0.1); text-transform: uppercase; letter-spacing: 0.04em; opacity: 0.78; }
+  .anatomy-spec .row:last-child { border-bottom: 1px solid rgba(0,0,0,0.1); }
+  .anatomy-spec .row b { color: var(--navy); font-weight: 500; }
+
+  /* ===== Size hierarchy ===== */
+  .size-stack { display: flex; flex-direction: column; gap: 24px; }
+  .size-row {
+    display: grid;
+    grid-template-columns: 140px 1fr 220px;
+    gap: 48px;
+    align-items: center;
+    padding: 32px 0;
+    border-bottom: 1px solid rgba(0,0,0,0.1);
+  }
+  .size-row:last-child { border-bottom: none; }
+  .size-row .label { font-family: var(--display); font-weight: 500; font-size: 32px; color: var(--navy); letter-spacing: -0.02em; }
+  .size-row .specs { font-family: var(--mono); font-size: 11px; line-height: 1.8; opacity: 0.65; text-transform: uppercase; letter-spacing: 0.06em; }
+
+  /* ===== Color swatches ===== */
+  .color-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+  .swatch { border-radius: 4px; overflow: hidden; border: 1px solid rgba(0,0,0,0.08); display: flex; flex-direction: column; }
+  .swatch .chip { min-height: 320px; padding: 24px; display: flex; align-items: flex-start; }
+  .swatch .chip .num { font-family: var(--mono); font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; opacity: 0.8; }
+  .swatch.navy .chip { background: var(--navy); color: var(--paper); }
+  .swatch.black .chip { background: var(--ink); color: var(--paper); }
+  .swatch.gray .chip { background: var(--gray); color: var(--ink); }
+  .swatch.accent .chip { background: var(--accent); color: var(--ink); }
+  .swatch .info { padding: 20px 24px; background: var(--paper-2); }
+  .swatch .info .name { font-family: var(--display); font-weight: 500; font-size: 22px; color: var(--navy); letter-spacing: -0.01em; }
+  .swatch .info .codes { font-family: var(--mono); font-size: 11px; line-height: 1.7; opacity: 0.7; text-transform: uppercase; letter-spacing: 0.04em; margin-top: 8px; }
+  .swatch .info .codes div { display: flex; justify-content: space-between; }
+
+  /* ===== Typography ===== */
+  .type-spec { display: grid; grid-template-columns: 240px 1fr 200px; gap: 32px; padding: 32px 0; border-top: 1px solid rgba(0,0,0,0.1); align-items: baseline; }
+  .type-spec:last-child { border-bottom: 1px solid rgba(0,0,0,0.1); }
+  .type-spec .meta { font-family: var(--mono); font-size: 11px; line-height: 1.8; text-transform: uppercase; letter-spacing: 0.06em; opacity: 0.65; }
+  .type-spec .meta .name { font-family: var(--display); font-weight: 500; font-size: 22px; color: var(--navy); margin-bottom: 6px; text-transform: none; letter-spacing: -0.01em; }
+  .type-spec .sample { color: var(--navy); line-height: 1; }
+  .type-spec .scale { font-family: var(--mono); font-size: 11px; opacity: 0.55; text-transform: uppercase; letter-spacing: 0.06em; text-align: right; }
+
+  /* ===== Iconography ===== */
+  .icon-grid {
+    display: grid;
+    grid-template-columns: repeat(8, 1fr);
+    gap: 12px;
+  }
+  .icon-cell {
+    background: var(--paper-2);
+    border: 1px solid rgba(0,0,0,0.08);
+    border-radius: 4px;
+    aspect-ratio: 1;
+    padding: 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .icon-cell svg { width: 36px; height: 36px; color: var(--navy); margin-bottom: auto; }
+  .icon-cell .icon-name { font-family: var(--mono); font-size: 9px; letter-spacing: 0.06em; text-transform: uppercase; opacity: 0.6; }
+
+  /* ===== PATTERNS ===== */
+  .pattern-grid { display: grid; grid-template-columns: 1.4fr 1fr; gap: 24px; }
+  .pattern-card {
+    border-radius: 6px;
+    overflow: hidden;
+    position: relative;
+    aspect-ratio: 16 / 9;
+    border: 1px solid rgba(255,255,255,0.1);
+  }
+  .pattern-card.tall { grid-row: span 2; aspect-ratio: 4 / 5; }
+  .pattern-card .tag {
+    position: absolute; top: 20px; left: 20px;
+    font-family: var(--mono); font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase;
+    color: var(--paper); opacity: 0.85; z-index: 2;
+    border: 1px solid rgba(255,255,255,0.3); padding: 6px 10px; border-radius: 2px;
+    background: rgba(0,0,0,0.18);
+    backdrop-filter: blur(4px);
+  }
+  .pattern-card .label-bottom {
+    position: absolute; bottom: 20px; left: 20px; right: 20px;
+    display: flex; justify-content: space-between;
+    font-family: var(--mono); font-size: 10px; letter-spacing: 0.1em; text-transform: uppercase;
+    color: var(--paper); opacity: 0.75; z-index: 2;
+  }
+
+  /* Pattern A: Tech dots */
+  .pat-dots {
+    background: var(--navy);
+  }
+  .pat-dots::before {
+    content: "";
+    position: absolute; inset: 0;
+    background-image: radial-gradient(rgba(255,255,255,0.55) 2px, transparent 2.2px);
+    background-size: 28px 28px;
+    background-position: 0 0;
+    mask-image: radial-gradient(ellipse at 30% 50%, black 0%, transparent 75%);
+    -webkit-mask-image: radial-gradient(ellipse at 30% 50%, black 0%, transparent 75%);
+  }
+  .pat-dots::after {
+    content: "";
+    position: absolute; inset: 0;
+    background-image:
+      linear-gradient(transparent 50%, rgba(255,172,85,0.4) 50%);
+    background-size: 100% 4px;
+    mask-image: radial-gradient(circle at 80% 60%, black 0%, transparent 30%);
+    -webkit-mask-image: radial-gradient(circle at 80% 60%, black 0%, transparent 30%);
+    opacity: 0.6;
+  }
+
+  /* Pattern B: Line art (architectural) */
+  .pat-lines {
+    background: var(--paper-2);
+    border: 1px solid rgba(0,0,0,0.08);
+  }
+  .pat-lines svg { width: 100%; height: 100%; display: block; }
+  .pat-lines .tag,
+  .pat-lines .label-bottom { color: var(--navy); opacity: 0.85; border-color: rgba(9,17,76,0.2); background: rgba(255,255,255,0.7); }
+  .pat-lines .label-bottom { background: transparent; }
+
+  /* Pattern C: Concentric / governance layers */
+  .pat-rings { background: var(--ink); overflow: hidden; }
+  .pat-rings::before {
+    content: "";
+    position: absolute;
+    width: 200%; height: 200%;
+    left: -50%; top: -50%;
+    background-image: repeating-radial-gradient(
+      circle at center,
+      transparent 0,
+      transparent 48px,
+      rgba(255,172,85,0.5) 48px,
+      rgba(255,172,85,0.5) 49px
+    );
+  }
+  .pat-rings::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at center, transparent 30%, var(--ink) 90%);
+  }
+
+  /* Pattern D: Grid blueprint */
+  .pat-grid {
+    background: var(--navy);
+    background-image:
+      linear-gradient(rgba(255,255,255,0.12) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255,255,255,0.12) 1px, transparent 1px),
+      linear-gradient(rgba(255,172,85,0.7) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255,172,85,0.7) 1px, transparent 1px);
+    background-size: 24px 24px, 24px 24px, 144px 144px, 144px 144px;
+  }
+
+  /* Pattern E: Diagonal striping */
+  .pat-stripe {
+    background:
+      repeating-linear-gradient(135deg,
+        var(--navy) 0,
+        var(--navy) 32px,
+        #1a2470 32px,
+        #1a2470 64px);
+    position: relative;
+  }
+  .pat-stripe::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background:
+      repeating-linear-gradient(135deg,
+        transparent 0, transparent 96px,
+        rgba(255,172,85,0.55) 96px, rgba(255,172,85,0.55) 100px,
+        transparent 100px, transparent 192px);
+  }
+
+  /* Usage rules */
+  .pattern-rules {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 32px;
+    margin-top: 32px;
+  }
+  .pattern-rules .rule {
+    padding: 24px;
+    border: 1px solid rgba(255,255,255,0.15);
+    border-radius: 4px;
+  }
+  .pattern-rules .rule .num { font-family: var(--display); font-weight: 500; font-size: 36px; color: var(--accent); letter-spacing: -0.02em; margin-bottom: 12px; }
+  .pattern-rules .rule h4 { font-family: var(--display); font-weight: 500; font-size: 20px; margin: 0 0 8px; letter-spacing: -0.01em; }
+  .pattern-rules .rule p { font-family: var(--display); font-size: 14px; line-height: 1.55; opacity: 0.78; margin: 0; text-wrap: pretty; }
+
+  /* ===== MERCHANDISE ===== */
+  .merch-grid {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr 1fr;
+    grid-template-rows: 320px 320px;
+    gap: 24px;
+  }
+  .merch-card {
+    background: var(--paper-2);
+    border: 1px solid rgba(0,0,0,0.08);
+    border-radius: 6px;
+    position: relative;
+    overflow: hidden;
+    display: grid;
+    place-items: center;
+    padding: 32px;
+  }
+  .merch-card.dark { background: var(--navy); }
+  .merch-card.gray { background: var(--gray); }
+  .merch-card.black { background: var(--ink); }
+  .merch-card .tag {
+    position: absolute; top: 16px; left: 16px;
+    font-family: var(--mono); font-size: 10px; letter-spacing: 0.12em; text-transform: uppercase;
+    opacity: 0.6;
+  }
+  .merch-card.dark .tag, .merch-card.black .tag { color: var(--paper); }
+
+  /* Banner mock */
+  .banner-mock {
+    width: 90%;
+    aspect-ratio: 3 / 1;
+    background: var(--navy);
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    padding: 24px 32px;
+    position: relative;
+    overflow: hidden;
+    color: var(--paper);
+    box-shadow: 0 20px 40px -20px rgba(0,0,0,0.4);
+  }
+  .banner-mock::after {
+    content: "";
+    position: absolute; inset: 0;
+    background-image: radial-gradient(rgba(255,255,255,0.18) 1.5px, transparent 1.5px);
+    background-size: 18px 18px;
+    mask-image: linear-gradient(90deg, transparent 40%, black);
+    -webkit-mask-image: linear-gradient(90deg, transparent 40%, black);
+    pointer-events: none;
+  }
+  .banner-mock .dga-logo { font-size: 36px; z-index: 1; }
+  .banner-mock .copy {
+    margin-left: auto;
+    z-index: 1;
+    text-align: right;
+  }
+  .banner-mock .copy .h {
+    font-family: var(--display); font-weight: 500; font-size: 22px; letter-spacing: -0.02em;
+  }
+  .banner-mock .copy .s {
+    font-family: var(--mono); font-size: 10px; letter-spacing: 0.1em; text-transform: uppercase; opacity: 0.7; margin-top: 4px;
+  }
+
+  /* Notebook mock */
+  .notebook-mock {
+    width: 70%;
+    aspect-ratio: 0.78;
+    background: var(--navy);
+    border-radius: 6px 12px 12px 6px;
+    padding: 28px 24px 24px 32px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    position: relative;
+    box-shadow: 0 30px 60px -30px rgba(0,0,0,0.5);
+    background-image:
+      linear-gradient(90deg, rgba(0,0,0,0.4) 0, transparent 12px),
+      radial-gradient(rgba(255,255,255,0.04) 1px, transparent 1px);
+    background-size: auto, 18px 18px;
+  }
+  .notebook-mock .top { color: var(--paper); }
+  .notebook-mock .bot {
+    font-family: var(--mono); font-size: 9px; letter-spacing: 0.12em; text-transform: uppercase;
+    color: var(--paper); opacity: 0.55; border-top: 1px solid rgba(255,255,255,0.18); padding-top: 12px;
+  }
+
+  /* Pen mock */
+  .pen-mock {
+    width: 80%;
+    height: 40px;
+    background: linear-gradient(180deg, #0d1660 0%, #09114C 50%, #050a30 100%);
+    border-radius: 4px;
+    position: relative;
+    box-shadow: 0 16px 32px -16px rgba(0,0,0,0.6);
+  }
+  .pen-mock::before {
+    content: "";
+    position: absolute;
+    right: -32px; top: 50%; transform: translateY(-50%);
+    width: 0; height: 0;
+    border-left: 36px solid #050a30;
+    border-top: 20px solid transparent;
+    border-bottom: 20px solid transparent;
+  }
+  .pen-mock::after {
+    content: "";
+    position: absolute;
+    right: -38px; top: 50%; transform: translateY(-50%);
+    width: 8px; height: 4px;
+    background: var(--paper);
+    border-radius: 1px;
+  }
+  .pen-mock .clip {
+    position: absolute;
+    left: 30%; top: 50%; transform: translateY(-50%);
+    width: 30%; height: 6px;
+    background: var(--accent);
+    border-radius: 1px;
+  }
+  .pen-mock .ring {
+    position: absolute;
+    right: 8px; top: 0; bottom: 0;
+    width: 4px;
+    background: var(--gray);
+  }
+
+  /* Tote mock */
+  .tote-mock {
+    width: 75%;
+    aspect-ratio: 0.85;
+    background: var(--paper);
+    border: 1px solid rgba(0,0,0,0.1);
+    border-radius: 4px 4px 12px 12px;
+    position: relative;
+    display: grid;
+    place-items: center;
+    box-shadow: 0 30px 60px -30px rgba(0,0,0,0.3);
+  }
+  .tote-mock::before, .tote-mock::after {
+    content: "";
+    position: absolute;
+    width: 14px; height: 80px;
+    border: 2px solid var(--ink);
+    border-radius: 100px 100px 0 0;
+    top: -56px;
+    border-bottom: none;
+  }
+  .tote-mock::before { left: 22%; }
+  .tote-mock::after { right: 22%; }
+
+  /* T-shirt mock — SVG */
+  .shirt-svg { width: 75%; max-width: 200px; height: auto; filter: drop-shadow(0 20px 30px rgba(0,0,0,0.25)); }
+
+  /* Lanyard mock */
+  .lanyard-mock {
+    width: 50%;
+    height: 90%;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .lanyard-mock .strap {
+    width: 32px;
+    flex: 1;
+    background: linear-gradient(90deg, #1a2470, var(--navy), #050a30);
+    background-size: 100% 12px;
+  }
+  .lanyard-mock .card {
+    width: 100%;
+    aspect-ratio: 0.7;
+    background: var(--paper);
+    border-radius: 6px;
+    box-shadow: 0 16px 32px -12px rgba(0,0,0,0.4);
+    padding: 14px;
+    margin-top: -8px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+  .lanyard-mock .card .name {
+    font-family: var(--display); font-weight: 500; font-size: 11px; color: var(--navy); margin-top: auto;
+  }
+  .lanyard-mock .card .role {
+    font-family: var(--mono); font-size: 7px; letter-spacing: 0.1em; text-transform: uppercase; opacity: 0.6; margin-top: 2px;
+  }
+
+  /* Mug mock — SVG-based for reliability */
+  .mug-svg { width: 70%; max-width: 200px; height: auto; filter: drop-shadow(0 20px 30px rgba(0,0,0,0.3)); }
+
+  /* Sticker sheet */
+  .sticker-mock {
+    width: 88%;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+  }
+  .sticker {
+    aspect-ratio: 1;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    overflow: hidden;
+  }
+  .sticker.s-navy { background: var(--navy); }
+  .sticker.s-paper { background: var(--paper); border: 2px solid var(--navy); }
+  .sticker.s-accent { background: var(--accent); }
+  .sticker.s-black { background: var(--ink); }
+  .sticker.s-rect { border-radius: 6px; }
+  .sticker .dga-logo { font-size: 18px; }
+
+  /* Stationery (in apps section) */
+  .biz-card {
+    width: 360px;
+    aspect-ratio: 1.75;
+    background: var(--paper);
+    border-radius: 4px;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    box-shadow: 0 30px 60px -30px rgba(9,17,76,0.4);
+    border: 1px solid rgba(0,0,0,0.06);
+  }
+  .biz-card.dark { background: var(--navy); border: none; }
+  .biz-card .person { font-family: var(--display); font-weight: 500; font-size: 18px; color: var(--navy); }
+  .biz-card.dark .person { color: var(--paper); }
+  .biz-card .title { font-family: var(--mono); font-size: 10px; letter-spacing: 0.1em; text-transform: uppercase; opacity: 0.65; margin-top: 4px; }
+  .biz-card.dark .title { color: var(--paper); opacity: 0.7; }
+  .biz-card .contact { font-family: var(--mono); font-size: 9px; line-height: 1.7; letter-spacing: 0.04em; opacity: 0.65; }
+  .biz-card.dark .contact { color: var(--paper); opacity: 0.7; }
+
+  /* Web mock */
+  .web-mock {
+    width: 100%;
+    aspect-ratio: 1.6;
+    background: var(--paper);
+    border: 1px solid rgba(0,0,0,0.08);
+    border-radius: 8px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+  }
+  .web-mock .browser { height: 28px; background: var(--gray-2); display: flex; align-items: center; padding: 0 12px; gap: 6px; border-bottom: 1px solid rgba(0,0,0,0.06); }
+  .web-mock .browser .dot { width: 8px; height: 8px; border-radius: 50%; background: rgba(0,0,0,0.15); }
+  .web-mock .browser .url { margin-left: 16px; font-family: var(--mono); font-size: 10px; opacity: 0.5; }
+  .web-mock .nav { padding: 12px 24px; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid rgba(0,0,0,0.06); }
+  .web-mock .nav .links { display: flex; gap: 16px; font-family: var(--mono); font-size: 9px; text-transform: uppercase; letter-spacing: 0.08em; opacity: 0.7; }
+  .web-mock .hero-w { flex: 1; padding: 24px; background: var(--navy); color: var(--paper); display: flex; flex-direction: column; justify-content: center; position: relative; overflow: hidden; }
+  .web-mock .hero-w::after {
+    content: "";
+    position: absolute; inset: 0;
+    background-image: radial-gradient(rgba(255,255,255,0.1) 1px, transparent 1px);
+    background-size: 16px 16px;
+    mask-image: linear-gradient(135deg, transparent 30%, black);
+    -webkit-mask-image: linear-gradient(135deg, transparent 30%, black);
+  }
+  .web-mock .hero-w h3 { font-family: var(--display); font-weight: 500; font-size: 26px; letter-spacing: -0.02em; margin: 0 0 8px; }
+  .web-mock .hero-w p { font-family: var(--display); font-size: 11px; opacity: 0.75; margin: 0; }
+
+  /* Signage */
+  .signage {
+    width: 100%;
+    aspect-ratio: 2.4;
+    background: var(--navy);
+    color: var(--paper);
+    border-radius: 4px;
+    padding: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+    overflow: hidden;
+  }
+  .signage::after {
+    content: "";
+    position: absolute; inset: 0;
+    background-image: radial-gradient(rgba(255,255,255,0.1) 1.5px, transparent 1.5px);
+    background-size: 28px 28px;
+    mask-image: linear-gradient(135deg, transparent 50%, black);
+    -webkit-mask-image: linear-gradient(135deg, transparent 50%, black);
+  }
+  .signage .building { font-family: var(--mono); font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; opacity: 0.55; border-left: 1px solid rgba(255,255,255,0.2); padding-left: 16px; line-height: 1.6; z-index: 1; }
+  .signage .dga-logo { z-index: 1; }
+
+  /* Apps grid */
+  .apps {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+  }
+  .app-card {
+    border: 1px solid rgba(0,0,0,0.08);
+    border-radius: 6px;
+    padding: 32px;
+    background: var(--paper-2);
+    position: relative;
+    min-height: 320px;
+    display: grid;
+    place-items: center;
+  }
+  .app-card .tag {
+    position: absolute; top: 16px; left: 20px;
+    font-family: var(--mono); font-size: 10px; letter-spacing: 0.12em; text-transform: uppercase;
+    opacity: 0.55;
+  }
+  .app-card.dark { background: linear-gradient(135deg, #d8d9da, #e4e5e6); }
+
+  /* End / closing */
+  .closing {
+    background: var(--navy);
+    color: var(--paper);
+    padding: 120px 96px;
+    text-align: center;
+    border-top: none;
+  }
+  .closing h2 {
+    font-family: var(--display); font-weight: 500; font-size: 96px; line-height: 0.95; letter-spacing: -0.04em; margin: 0 0 32px; color: var(--paper);
+  }
+  .closing h2 em { font-family: var(--serif); font-style: italic; font-weight: 400; color: var(--gray); }
+  .closing .sub { font-family: var(--mono); font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; opacity: 0.6; margin-bottom: 56px; }
+  .closing .info {
+    font-family: var(--mono); font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; opacity: 0.65;
+    border-top: 1px solid rgba(255,255,255,0.18);
+    padding-top: 24px;
+    width: 480px;
+    margin: 64px auto 0;
+  }
+  .closing .info .row { display: flex; justify-content: space-between; padding: 8px 0; }
+  .closing .info .row + .row { border-top: 1px solid rgba(255,255,255,0.12); }
+
+  /* Tweaks panel — floating */
+  .tweaks-trigger { position: fixed; bottom: 16px; right: 16px; z-index: 50; }
+</style>
+</head>
+
+<body>
+
+<!-- LOGO ASSET — define once, reuse via <use> -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="dga-logo" viewBox="0 0 89 90">
+      <g clip-path="url(#dga-clip)">
+        <path fill-rule="evenodd" clip-rule="evenodd" fill="#09114C" d="M37.9272 18.4515L43.089 21.4335V24.816C43.089 26.1907 42.1001 26.6632 41.1263 26.2006C42.3496 26.8025 43.0877 27.1205 43.089 28.5433V38.6955C43.089 39.7778 42.1697 41.0791 40.2655 39.979L27.9693 32.8746C26.2252 31.8671 25.8818 31.2435 25.8818 28.9822V11.4909L30.9012 14.391V27.3814C30.9012 28.2107 30.9472 28.9441 31.6853 29.37L37.086 32.4908C37.4655 32.7103 37.9252 32.6538 37.9252 32.0308V28.5019C37.9252 27.8375 37.8667 27.465 37.2981 27.1364L35.7222 26.2269V21.799L37.0847 22.5875C37.4643 22.8064 37.924 22.7505 37.924 22.1276V18.4521L37.9272 18.4515ZM42.2059 18.6268L27.7152 10.2535L32.7451 7.34766L43.5796 13.6069C43.7665 13.7041 43.974 13.7547 44.1846 13.7547C44.3952 13.7547 44.6027 13.7041 44.7896 13.6069L49.6488 10.8009C50.1479 10.5124 50.2122 10.1628 49.7525 9.89732L46.7826 8.18081L51.8236 5.26776L58.6894 9.23295C58.8858 9.31818 59.0532 9.45852 59.1716 9.63693C59.29 9.81534 59.3543 10.0242 59.3566 10.2384C59.359 10.4526 59.2994 10.6627 59.1849 10.8437C59.0705 11.0247 58.9061 11.1688 58.7117 11.2583L45.9618 18.6255C45.3905 18.9527 44.7436 19.1248 44.0854 19.1248C43.4271 19.1248 42.7804 18.9527 42.2091 18.6255L42.2059 18.6268ZM45.0759 31.2205V38.6962C45.0759 39.7785 45.9953 41.0797 47.8995 39.9796L60.1951 32.8752C61.9391 31.8678 62.2818 31.2441 62.2818 28.9828V14.7589C62.2818 13.2625 61.371 12.0166 59.2875 13.2238C54.5046 15.995 49.87 18.6952 45.0759 21.4651V26.6677C48.8665 24.4685 52.6545 22.269 56.4398 20.0693C56.776 19.8722 57.1745 19.8971 57.2618 20.3368V22.1821L46.776 28.2514C45.2861 29.1143 45.0759 29.575 45.0759 31.2205ZM57.2625 27.6292V28.1661C57.2971 28.4483 57.2393 28.734 57.0978 28.9806C56.9564 29.2272 56.7388 29.4213 56.4778 29.5336L50.968 32.7372C50.5878 32.9561 50.0776 32.9291 50.0776 32.3061V31.5582C50.0634 31.3495 50.113 31.1416 50.2202 30.962C50.3273 30.7824 50.4867 30.6399 50.6771 30.5535L56.3524 27.2566C56.6886 27.0594 57.2612 26.9563 57.2612 27.6292H57.2625Z"/>
+        <path fill-rule="evenodd" clip-rule="evenodd" fill="#FFAC55" d="M48.5798 3.39744L44.5894 1.09229C44.4335 1.01113 44.2603 0.96875 44.0845 0.96875C43.9087 0.96875 43.7355 1.01113 43.5795 1.09229L39.5182 3.43883C39.2916 3.60246 39.2648 3.83322 39.5839 4.01656L43.5776 6.3238C43.7335 6.4049 43.9068 6.44718 44.0825 6.44718C44.2583 6.44718 44.4315 6.4049 44.5875 6.3238L48.5817 4.01592C48.9271 3.81746 48.8654 3.56107 48.5798 3.39744Z"/>
+      </g>
+      <defs>
+        <clipPath id="dga-clip">
+          <rect width="88.1643" height="88.143" fill="white" transform="translate(0 0.96875)"/>
+        </clipPath>
+      </defs>
+    </symbol>
+  </defs>
+</svg>
+
+<div class="doc">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="top-meta">
+      <span>ბრენდბუქი / 2026 — V. 1.0</span>
+      <span>ტომი I</span>
+    </div>
+    <div class="corner-mark">
+      <span class="dga-logo on-dark" style="font-size: 96px;"><svg><use href="#dga-logo"/></svg></span>
+    </div>
+    <div class="title-block">
+      <div style="font-family: var(--mono); font-size: 14px; letter-spacing: 0.14em; text-transform: uppercase; opacity: 0.7; margin-bottom: 32px;">
+        Digital Governance Agency
+      </div>
+      <h1>ბრენდ<em>ბუქი</em></h1>
+      <div class="meta-grid">
+        <div class="cell">დოკუმენტი<b>DGA-BB-01</b></div>
+        <div class="cell">ვერსია<b>1.0 — აპრილი 2026</b></div>
+        <div class="cell">აუდიტორია<b>შიდა · პარტნიორები</b></div>
+        <div class="cell">კონტაქტი<b>brand@dga.gov</b></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TOC -->
+  <section class="sec">
+    <div class="sec-tag"><span class="num"><b>00</b> · სარჩევი</span><span>Index</span></div>
+    <div class="sec-head">
+      <h2>რა გვაქვს<br>შიგნით.</h2>
+      <p class="lede">სახელმძღვანელო ყველასთვის, ვინც აყალიბებს, როგორ გამოიყურება, ჟღერს და იქცევა სააგენტო — ყველა ციფრულ, ბეჭდურ თუ გარემო ზედაპირზე, რომელსაც ვეხებით.</p>
+    </div>
+    <div class="toc">
+      <div class="row"><span class="num">01</span><span class="name">ლოგო</span><span class="pg">გვ. 03</span></div>
+      <div class="row"><span class="num">02</span><span class="name">აგებულება</span><span class="pg">გვ. 04</span></div>
+      <div class="row"><span class="num">03</span><span class="name">მონო და ინვერსია</span><span class="pg">გვ. 05</span></div>
+      <div class="row"><span class="num">04</span><span class="name">ზომების იერარქია</span><span class="pg">გვ. 06</span></div>
+      <div class="row"><span class="num">05</span><span class="name">ფერთა პალიტრა</span><span class="pg">გვ. 07</span></div>
+      <div class="row"><span class="num">06</span><span class="name">ტიპოგრაფია</span><span class="pg">გვ. 08</span></div>
+      <div class="row"><span class="num">07</span><span class="name">იკონოგრაფია</span><span class="pg">გვ. 09</span></div>
+      <div class="row"><span class="num">08</span><span class="name">გრაფიკული პატერნები</span><span class="pg">გვ. 10</span></div>
+      <div class="row"><span class="num">09</span><span class="name">საკანცელარიო</span><span class="pg">გვ. 11</span></div>
+      <div class="row"><span class="num">10</span><span class="name">სუვენირები</span><span class="pg">გვ. 12</span></div>
+      <div class="row"><span class="num">11</span><span class="name">ვები და აბრები</span><span class="pg">გვ. 13</span></div>
+      <div class="row"><span class="num">12</span><span class="name">დასკვნა</span><span class="pg">გვ. 14</span></div>
+    </div>
+  </section>
+
+  <!-- 01 — LOGO -->
+  <section class="sec">
+    <div class="sec-tag"><span class="num"><b>01</b> · ლოგო</span><span>1.1 — ძირითადი ნიშანი</span></div>
+    <div class="sec-head">
+      <h2>ნიშანი.</h2>
+      <p class="lede">ჩვენი ლოგო ჩვენი იდენტობის ქვაკუთხედია. ის აერთიანებს მრავალშრიან გეომეტრიულ მონოგრამას — მმართველობის არქიტექტურის სიმბოლოს — და ერთ თბილ აქცენტს, რომელიც მოძრაობასა და ღიაობას აღნიშნავს.</p>
+    </div>
+    <div class="logo-stage">
+      <span class="dga-logo size-xl"><svg><use href="#dga-logo"/></svg></span>
+    </div>
+  </section>
+
+  <!-- 02 — CONSTRUCTION -->
+  <section class="sec">
+    <div class="sec-tag"><span class="num"><b>02</b> · აგებულება</span><span>1.2 — ანატომია და თავისუფალი ზონა</span></div>
+    <div class="sec-head">
+      <h2>გრიდზე აგებული.</h2>
+      <p class="lede">ნიშანი მოთავსებულია 16×16 ერთეულიან გრიდში. ყველა მხრიდან დაიცავით <b>2x</b> თავისუფალი ზონა, სადაც x ნიშნის სიმაღლის მეოთხედია. არასოდეს გადახაზოთ, შეცვალოთ პროპორციები ან ჩაანაცვლოთ ნიშანი.</p>
+    </div>
+    <div class="anatomy">
+      <div class="frame">
+        <div class="clear-zone"></div>
+        <span class="dga-logo" style="font-size: 200px; z-index: 1;"><svg><use href="#dga-logo"/></svg></span>
+        <div class="x-marker" style="top: 20%; left: 50%; transform: translate(-50%, -50%);">2x</div>
+        <div class="x-marker" style="top: 50%; left: 20%; transform: translate(-50%, -50%);">2x</div>
+      </div>
+      <div class="anatomy-spec">
+        <div class="row"><span>საკონსტრუქციო გრიდი</span><b>16 × 16 ერთეული</b></div>
+        <div class="row"><span>თავისუფალი ზონა</span><b>2x — ყველა მხრიდან</b></div>
+        <div class="row"><span>მინ. ბეჭდვის ზომა</span><b>სიმაღლე 12 მმ</b></div>
+        <div class="row"><span>მინ. ეკრანული ზომა</span><b>სიმაღლე 32 px</b></div>
+        <div class="row"><span>ფაილის ფორმატები</span><b>SVG · PDF · PNG</b></div>
+        <p class="body-copy" style="margin-top: 32px;">ყოველთვის გამოიყენეთ ნიშანი დამტკიცებული მასტერ-ფაილებიდან. აქცენტური ზოლი ლოგოს განუყოფელი ნაწილია — სრულფერად გამოყენებაში უნდა დარჩეს თბილი ნარინჯისფერი (#FFAC55), მონო ვარიანტებში კი ერწყმის ძირითად ფერს.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 03 — MONO & REVERSED -->
+  <section class="sec">
+    <div class="sec-tag"><span class="num"><b>03</b> · მონო და ინვერსია</span><span>1.3 — ერთფეროვანი ვარიანტები</span></div>
+    <div class="sec-head">
+      <h2>ოთხი ვარიანტი.</h2>
+      <p class="lede">გამოიყენეთ სრული ფერი, სადაც მასალა ამის საშუალებას იძლევა. როცა ფერადი რეპროდუქცია შეუძლებელია — გრავირება, ერთპლასტიანი ბეჭდვა, მონოქრომული ნაქარგი — მიმართეთ ქვემოთ მოცემულ მონო ვარიანტებს.</p>
+    </div>
+    <div class="mono-grid">
+      <div class="mono-cell on-paper">
+        <span class="dga-logo size-m"><svg><use href="#dga-logo"/></svg></span>
+        <span class="tag">A — სრული ფერი / ქაღალდი</span>
+      </div>
+      <div class="mono-cell on-navy">
+        <span class="dga-logo size-m on-dark"><svg><use href="#dga-logo"/></svg></span>
+        <span class="tag">B — ინვერსია / ნავი</span>
+      </div>
+      <div class="mono-cell on-paper">
+        <span class="dga-logo size-m mono-black"><svg><use href="#dga-logo"/></svg></span>
+        <span class="tag">C — მონო შავი</span>
+      </div>
+      <div class="mono-cell on-black">
+        <span class="dga-logo size-m mono-white"><svg><use href="#dga-logo"/></svg></span>
+        <span class="tag">D — მონო თეთრი</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 04 — SIZE -->
+  <section class="sec">
+    <div class="sec-tag"><span class="num"><b>04</b> · ზომა</span><span>1.4 — იერარქია</span></div>
+    <div class="sec-head">
+      <h2>სამი ზომა,<br>ყველა ზედაპირი.</h2>
+      <p class="lede">ლოგო ფორმატს უნდა მოერგოს. შეარჩიეთ ზომა, რომელიც ამ მედიუმისთვის წაკითხვადობას უნარჩუნებს — დიდი მთავარი ზედაპირებისთვის, საშუალო დოკუმენტებისა და სუვენირებისთვის, პატარა კომპაქტური UI-სა და მეტამონაცემებისთვის.</p>
+    </div>
+    <div class="size-stack">
+      <div class="size-row">
+        <div class="label">დიდი</div>
+        <span class="dga-logo size-l"><svg><use href="#dga-logo"/></svg></span>
+        <div class="specs">ბეჭდვა ≥ 96pt<br>ციფრული ≥ 120 px<br>ჰერო · ბილბორდი · ყდა</div>
+      </div>
+      <div class="size-row">
+        <div class="label">საშუალო</div>
+        <span class="dga-logo size-m"><svg><use href="#dga-logo"/></svg></span>
+        <div class="specs">ბეჭდვა 36–96pt<br>ციფრული 56–120 px<br>დოკუმენტი · ბლანკი</div>
+      </div>
+      <div class="size-row">
+        <div class="label">პატარა</div>
+        <span class="dga-logo size-s"><svg><use href="#dga-logo"/></svg></span>
+        <div class="specs">ბეჭდვა 12–36pt<br>ციფრული 28–56 px<br>ფუტერი · UI · favicon</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 05 — COLOR -->
+  <section class="sec">
+    <div class="sec-tag"><span class="num"><b>05</b> · ფერი</span><span>2.1 — პალიტრა</span></div>
+    <div class="sec-head">
+      <h2>პალიტრა.</h2>
+      <p class="lede">ფერი ისეთივე ძალისაა, როგორც ნებისმიერი სხვა გრაფიკული ელემენტი. პალიტრა შეგნებულად შეზღუდულია — სამი ძირითადი ფერი და თბილი აქცენტი — რათა ბრენდი აღიქმებოდეს გააზრებულად, თავშეკავებულად და ავტორიტეტულად.</p>
+    </div>
+    <div class="color-grid">
+      <div class="swatch navy">
+        <div class="chip"><div class="num">01</div></div>
+        <div class="info">
+          <div class="name">DGA ნავი</div>
+          <div class="codes">
+            <div><span>HEX</span><span>#09114C</span></div>
+            <div><span>RGB</span><span>9 / 17 / 76</span></div>
+            <div><span>CMYK</span><span>100 · 96 · 30 · 36</span></div>
+            <div><span>Pantone</span><span>281 C</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="swatch black">
+        <div class="chip"><div class="num">02</div></div>
+        <div class="info">
+          <div class="name">მელნისფერი შავი</div>
+          <div class="codes">
+            <div><span>HEX</span><span>#000000</span></div>
+            <div><span>RGB</span><span>0 / 0 / 0</span></div>
+            <div><span>CMYK</span><span>0 · 0 · 0 · 100</span></div>
+            <div><span>Pantone</span><span>Black</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="swatch gray">
+        <div class="chip"><div class="num">03</div></div>
+        <div class="info">
+          <div class="name">სამოქალაქო რუხი</div>
+          <div class="codes">
+            <div><span>HEX</span><span>#D1D3D4</span></div>
+            <div><span>RGB</span><span>209 / 211 / 212</span></div>
+            <div><span>CMYK</span><span>17 · 12 · 12 · 0</span></div>
+            <div><span>Pantone</span><span>427 C</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-top: 24px;">
+      <div class="swatch accent">
+        <div class="chip"><div class="num">04 — აქცენტი</div></div>
+        <div class="info">
+          <div class="name">სიგნალური ნარინჯისფერი</div>
+          <div class="codes" style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px;">
+            <div><span style="display:block; opacity:0.5;">HEX</span><span>#FFAC55</span></div>
+            <div><span style="display:block; opacity:0.5;">RGB</span><span>255 / 172 / 85</span></div>
+            <div><span style="display:block; opacity:0.5;">CMYK</span><span>0 · 36 · 75 · 0</span></div>
+            <div><span style="display:block; opacity:0.5;">Pantone</span><span>1495 C</span></div>
+          </div>
+        </div>
+      </div>
+      <div style="border: 1px solid rgba(0,0,0,0.08); border-radius: 4px; padding: 24px; background: var(--paper-2);">
+        <div class="eyebrow" style="margin-bottom: 12px;">რეკომენდებული თანაფარდობა</div>
+        <div style="display: flex; height: 56px; border-radius: 3px; overflow: hidden;">
+          <div style="background: var(--paper-2); border: 1px solid rgba(0,0,0,0.06); flex: 60; display: grid; place-items: center; font-family: var(--mono); font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase;">ქაღალდი · 60%</div>
+          <div style="background: var(--navy); color: var(--paper); flex: 28; display: grid; place-items: center; font-family: var(--mono); font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase;">ნავი · 28%</div>
+          <div style="background: var(--gray); flex: 8; display: grid; place-items: center; font-family: var(--mono); font-size: 10px; letter-spacing: 0.06em; text-transform: uppercase;">რუხი</div>
+          <div style="background: var(--accent); flex: 4; display: grid; place-items: center; font-family: var(--mono); font-size: 10px; letter-spacing: 0.06em; text-transform: uppercase;">აქც.</div>
+        </div>
+        <p class="body-copy" style="font-size: 13px; margin-top: 16px;">წინა პლანზე — ქაღალდი. დასაყრდენად — ნავი. სტრუქტურისთვის — რუხი. სიგნალური ნარინჯისფერი მხოლოდ აქცენტისთვის გამოიყენეთ — არასოდეს ფონად ან შესავსებად.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 06 — TYPOGRAPHY -->
+  <section class="sec">
+    <div class="sec-tag"><span class="num"><b>06</b> · ტიპოგრაფია</span><span>3.1 — შრიფტები და სკალა</span></div>
+    <div class="sec-head">
+      <h2>ტიპოგრაფია.</h2>
+      <p class="lede">ორი შრიფტი და დამატებით სარედაქციო დახრა. სისტემა შექმნილია იმისათვის, რომ იკითხება ყოველ ზომაზე — შენობაღან გამწოდილ ბანერამდე — ტენდერულ დოკუმენტში სქოლიომდე.</p>
+    </div>
+    <div class="type-spec">
+      <div class="meta">
+        <div class="name">Inter</div>
+        სადემონსტრაციო · სათაურები · UI<br>
+        წონა 400 / 500 / 600 / 700<br>
+        შუალედი დაშორება −2% — −4%
+      </div>
+      <div class="sample" style="font-family: var(--display); font-weight: 500; font-size: 96px; letter-spacing: -0.03em;">აა ბბ გგ</div>
+      <div class="scale">D1 / 96–168 px<br>H1 / 56 px<br>H2 / 32 px</div>
+    </div>
+    <div class="type-spec">
+      <div class="meta">
+        <div class="name">IBM Plex Mono</div>
+        ფუნქციური · ecარწერები · მონაცემები<br>
+        წონა 400 / 500<br>
+        შუალედი დაშორება +4% — +12%
+      </div>
+      <div class="sample" style="font-family: var(--mono); font-size: 88px;">Aa Bb 12</div>
+      <div class="scale">Mono / 11–14 px<br>წაწერი მაჭ.<br>ცხრილები — ტაბულარული</div>
+    </div>
+    <div class="type-spec">
+      <div class="meta">
+        <div class="name">Source Serif 4</div>
+        სარედაქციო · მ ხოლოდ დახრილი აქცენტი<br>
+        წონა 400<br>
+        შუალედი დაშორება 0%
+      </div>
+      <div class="sample" style="font-family: var(--serif); font-style: italic; font-size: 96px; color: var(--navy);">trust.</div>
+      <div class="scale">დახრილი მხოლოდ<br>სათაურებში<br>არასოდეს ოსით ტექსტში</div>
+    </div>
+  </section>
+
+  <!-- 07 — ICONOGRAPHY -->
+  <section class="sec">
+    <div class="sec-tag"><span class="num"><b>07</b> · იკონები</span><span>4.1 — სისტემა</span></div>
+    <div class="sec-head">
+      <h2>იკონოგრაფია.</h2>
+      <p class="lede">დახაზულია 24-ერთეულიან გრიდზე, 2-ერთეულიანი ხაზითა და 4-ერთეულიანი კუთხეების რადიუსით. გამოიყენეთ ხაზოვანი იკონები ნავისფრის ფერში — ქაღალდზე და პირიქით. მოერიდეთ გამოყენებულ და ორფეროვან ვარიანტებს — ისინი რითმს უხდიაზ სისტემას.</p>
+    </div>
+    <div class="icon-grid">
+      <div class="icon-cell"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg><div class="icon-name">დაშბორდი</div></div>
+      <div class="icon-cell"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg><div class="icon-name">ქსელი</div></div>
+      <div class="icon-cell"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7l8-4z"/></svg><div class="icon-name">უსაფრთხოება</div></div>
+      <div class="icon-cell"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18M7 15h4"/></svg><div class="icon-name">ჩანაწერები</div></div>
+      <div class="icon-cell"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21V9l8-6 8 6v12"/><path d="M9 21v-7h6v7"/></svg><div class="icon-name">სააგენტო</div></div>
+      <div class="icon-cell"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-7 8-7s8 3 8 7"/></svg><div class="icon-name">მოქალაქე</div></div>
+      <div class="icon-cell"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg><div class="icon-name">მოდულები</div></div>
+      <div class="icon-cell"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l3-7 4 14 3-7h4"/></svg><div class="icon-name">სიგნალი</div></div>
+      <div class="icon-cell"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg><div class="icon-name">დრო</div></div>
+      <div class="icon-cell"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7l9-4 9 4-9 4-9-4z"/><path d="M3 12l9 4 9-4M3 17l9 4 9-4"/></svg><div class="icon-name">სტრუქტურა</div></div>
+      <div class="icon-cell"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg><div class="icon-name">წინ წასნულა</div></div>
+      <div class="icon-cell"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M16 16l5 5"/></svg><div class="icon-name">ძიება</div></div>
+      <div class="icon-cell"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v6H4zM4 14h16v6H4zM8 7h.01M8 17h.01"/></svg><div class="icon-name">სერვერი</div></div>
+      <div class="icon-cell"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l4 4L19 7"/></svg><div class="icon-name">დადასტურებული</div></div>
+      <div class="icon-cell"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 9h6v6H9z"/></svg><div class="icon-name">ჩარჩო</div></div>
+      <div class="icon-cell"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l3 6 6 1-4.5 4 1 6L12 17l-5.5 3 1-6L3 10l6-1z"/></svg><div class="icon-name">აღიარება</div></div>
+    </div>
+  </section>
+
+  <!-- 08 — GRAPHIC PATTERNS -->
+  <section class="sec dark">
+    <div class="sec-tag"><span class="num"><b>08</b> · გრაფიკული სისტემა</span><span>5.1 — პატერნები და ხაზოვანი გრაფიკა</span></div>
+    <div class="sec-head">
+      <h2>გრაფიკული<br>პატერნები.</h2>
+      <p class="lede">ბრენდთან შეწონებული ტექსტურების ნაკრები ბანერებისთვის, ყდებისთვის, სოციალური მედიისთვის და გარე გრაფიკისთვის. ყოველ პატერნს აქვს განსხვავებული მნიშვნელობა — გამოიყენეთ ორიენტირებულად, არასოდეს დეკორაციად.</p>
+    </div>
+    <div class="pattern-grid">
+      <!-- A: Tech dots -->
+      <div class="pattern-card pat-dots tall">
+        <span class="tag">A — ტექ წერტილები</span>
+        <div class="label-bottom"><span>სიმკვრივე · 28u</span><span>გამოყენება · ჰერო / ციფრული</span></div>
+      </div>
+      <!-- B: Line art -->
+      <div class="pattern-card pat-lines">
+        <svg viewBox="0 0 800 450" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
+          <g stroke="#09114C" stroke-width="1.2" fill="none" opacity="0.85">
+            <path d="M0 320 L800 320"/>
+            <path d="M0 340 L800 340" opacity="0.5"/>
+            <!-- buildings -->
+            <rect x="60" y="180" width="80" height="140"/>
+            <rect x="80" y="200" width="8" height="20" fill="#09114C"/>
+            <rect x="100" y="200" width="8" height="20" fill="#09114C"/>
+            <rect x="120" y="200" width="8" height="20" fill="#09114C"/>
+            <rect x="80" y="240" width="8" height="20" fill="#09114C"/>
+            <rect x="100" y="240" width="8" height="20" fill="#09114C"/>
+            <rect x="120" y="240" width="8" height="20" fill="#09114C"/>
+            <rect x="80" y="280" width="8" height="20" fill="#09114C"/>
+            <rect x="120" y="280" width="8" height="20" fill="#09114C"/>
+
+            <rect x="170" y="120" width="100" height="200"/>
+            <line x1="170" y1="160" x2="270" y2="160"/>
+            <line x1="170" y1="200" x2="270" y2="200"/>
+            <line x1="170" y1="240" x2="270" y2="240"/>
+            <line x1="170" y1="280" x2="270" y2="280"/>
+            <line x1="220" y1="120" x2="220" y2="320"/>
+
+            <polygon points="300,140 380,80 460,140 460,320 300,320"/>
+            <line x1="380" y1="80" x2="380" y2="320"/>
+            <circle cx="380" cy="170" r="14"/>
+
+            <rect x="490" y="200" width="60" height="120"/>
+            <rect x="500" y="220" width="40" height="6" fill="#09114C"/>
+            <rect x="500" y="240" width="40" height="6" fill="#09114C"/>
+            <rect x="500" y="260" width="40" height="6" fill="#09114C"/>
+
+            <rect x="580" y="100" width="140" height="220"/>
+            <line x1="580" y1="140" x2="720" y2="140"/>
+            <line x1="580" y1="180" x2="720" y2="180"/>
+            <line x1="580" y1="220" x2="720" y2="220"/>
+            <line x1="580" y1="260" x2="720" y2="260"/>
+            <line x1="650" y1="100" x2="650" y2="320"/>
+
+            <!-- antenna -->
+            <line x1="380" y1="80" x2="380" y2="40" stroke="#FFAC55" stroke-width="2"/>
+            <circle cx="380" cy="36" r="4" fill="#FFAC55" stroke="none"/>
+
+            <!-- ground hatching -->
+            <g stroke-width="0.8" opacity="0.4">
+              <line x1="0" y1="350" x2="800" y2="350"/>
+              <line x1="0" y1="360" x2="800" y2="360"/>
+              <line x1="0" y1="370" x2="800" y2="370"/>
+              <line x1="0" y1="380" x2="800" y2="380"/>
+            </g>
+          </g>
+        </svg>
+        <span class="tag">B — ხაზოვანი გრაფიკა</span>
+        <div class="label-bottom" style="color: var(--navy);"><span>ხაზი · 1.2pt</span><span>გამოყენება · სარედაქციო</span></div>
+      </div>
+
+      <!-- C: Concentric rings -->
+      <div class="pattern-card pat-rings">
+        <span class="tag">C — შრეები</span>
+        <div class="label-bottom"><span>დაშორება · 48px</span><span>გამოყენება · ნაბეჭდი ყდები</span></div>
+      </div>
+
+      <!-- D: Grid blueprint -->
+      <div class="pattern-card pat-grid">
+        <span class="tag">D — ნახაზი</span>
+        <div class="label-bottom"><span>24 / 144 გრიდი</span><span>გამოყენება · ანგარიშები</span></div>
+      </div>
+
+      <!-- E: Diagonal stripe -->
+      <div class="pattern-card pat-stripe">
+        <span class="tag">E — დიაგონალური</span>
+        <div class="label-bottom"><span>კუთხე · 135°</span><span>გამოყენება · ბანერები</span></div>
+      </div>
+    </div>
+
+    <div class="pattern-rules">
+      <div class="rule">
+        <div class="num">01</div>
+        <h4>ერთი პატერნი ერთდროულად</h4>
+        <p>არასოდეს გააერთიანოთ ორი პატერნი ერთ კომპოზიციაში. აირჩიეთ ის, რომელიც მნიშვნელობას ატარებს, და მიეცით მას სივრცე.</p>
+      </div>
+      <div class="rule">
+        <div class="num">02</div>
+        <h4>დაარყვეთ ნავიზე</h4>
+        <p>პატერნები ცხოვრობს ნავზე ან მელნისფერ შავზე. არასოდეს გადაადგინოთ ქაღალდზე — ცილი ფონზე ისინი დეკორატიულ ხმაურს წარმოადგენენ.</p>
+      </div>
+      <div class="rule">
+        <div class="num">03</div>
+        <h4>აქცენტი — ზომიერად</h4>
+        <p>სიგნალური ნარინჯისფერით პატერნში ხაზგასმული უნდა იყოს მხოლოდ ერთი ელემენტი — არასოდეს მისი დიდი ნაწილი. აქცენტი სასვენი ნიშანია.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 09 — STATIONERY -->
+  <section class="sec">
+    <div class="sec-tag"><span class="num"><b>09</b> · Stationery</span><span>6.1 — Print collateral</span></div>
+    <div class="sec-head">
+      <h2>Stationery.</h2>
+      <p class="lede">Business cards, letterhead, and folders carry the agency into every meeting. Keep the layout grid-strict and the surface generous — quiet pages signal trust.</p>
+    </div>
+    <div class="apps">
+      <div class="app-card dark">
+        <span class="tag">A — Business cards</span>
+        <div style="display: flex; gap: 24px; transform: rotate(-3deg);">
+          <div class="biz-card">
+            <span class="dga-logo size-s"><svg><use href="#dga-logo"/></svg></span>
+            <div>
+              <div class="person">N. Tabidze</div>
+              <div class="title">Director, Digital Services</div>
+              <div class="contact" style="margin-top: 10px;">n.tabidze@dga.gov<br>+000 0 000 00 00<br>dga.gov / Tbilisi</div>
+            </div>
+          </div>
+          <div class="biz-card dark" style="transform: rotate(7deg) translateY(20px);">
+            <span class="dga-logo size-s on-dark"><svg><use href="#dga-logo"/></svg></span>
+            <div>
+              <div class="person">N. Tabidze</div>
+              <div class="title">Director, Digital Services</div>
+              <div class="contact" style="margin-top: 10px;">n.tabidze@dga.gov<br>+000 0 000 00 00<br>dga.gov / Tbilisi</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="app-card" style="padding: 32px;">
+        <span class="tag">B — Letterhead</span>
+        <div style="width: 280px; aspect-ratio: 0.77; background: var(--paper); border: 1px solid rgba(0,0,0,0.1); padding: 24px; box-shadow: 0 30px 60px -30px rgba(0,0,0,0.2);">
+          <div style="display: flex; justify-content: space-between; border-bottom: 1px solid var(--navy); padding-bottom: 14px;">
+            <span class="dga-logo" style="font-size: 28px;"><svg><use href="#dga-logo"/></svg></span>
+            <div style="font-family: var(--mono); font-size: 8px; letter-spacing: 0.06em; text-transform: uppercase; opacity: 0.6; line-height: 1.6; text-align: right;">Reg. 000-00-00<br>14 May 2026<br>Ref. DGA/2026/041</div>
+          </div>
+          <div style="margin-top: 16px;">
+            <div style="height: 4px; background: rgba(0,0,0,0.08); margin-bottom: 6px; width: 70%;"></div>
+            <div style="height: 4px; background: rgba(0,0,0,0.08); margin-bottom: 6px; width: 90%;"></div>
+            <div style="height: 4px; background: rgba(0,0,0,0.08); margin-bottom: 6px; width: 60%;"></div>
+            <div style="height: 4px; background: rgba(0,0,0,0.08); margin-bottom: 6px; width: 80%; margin-top: 14px;"></div>
+            <div style="height: 4px; background: rgba(0,0,0,0.08); margin-bottom: 6px; width: 88%;"></div>
+            <div style="height: 4px; background: rgba(0,0,0,0.08); margin-bottom: 6px; width: 50%;"></div>
+            <div style="height: 4px; background: rgba(0,0,0,0.08); margin-bottom: 6px; width: 86%; margin-top: 14px;"></div>
+            <div style="height: 4px; background: rgba(0,0,0,0.08); margin-bottom: 6px; width: 70%;"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 10 — MERCHANDISE -->
+  <section class="sec dark">
+    <div class="sec-tag"><span class="num"><b>10</b> · Merchandise</span><span>6.2 — Branded objects</span></div>
+    <div class="sec-head">
+      <h2>Merchandise.</h2>
+      <p class="lede">Branded objects extend the agency's identity into the everyday — banners at events, notebooks at the desk, lanyards at the door. Keep the application restrained: one mark, one accent, generous space.</p>
+    </div>
+    <div class="merch-grid">
+      <!-- Banner (large left) -->
+      <div class="merch-card" style="background: var(--ink); grid-row: span 2; padding: 56px 32px; align-items: center;">
+        <span class="tag" style="color: var(--paper);">A — Roll-up banner</span>
+        <div class="banner-mock" style="width: 95%; aspect-ratio: 0.42; flex-direction: column; padding: 32px; align-items: flex-start; justify-content: space-between;">
+          <span class="dga-logo size-s on-dark"><svg><use href="#dga-logo"/></svg></span>
+          <div style="text-align: left;">
+            <div style="font-family: var(--display); font-weight: 500; font-size: 28px; line-height: 0.95; letter-spacing: -0.025em; color: var(--paper); max-width: 200px; text-wrap: balance;">Modernizing public services.</div>
+            <div style="font-family: var(--mono); font-size: 9px; letter-spacing: 0.1em; text-transform: uppercase; opacity: 0.65; margin-top: 14px; color: var(--paper);">DGA · Forum 2026</div>
+          </div>
+          <div style="font-family: var(--mono); font-size: 9px; letter-spacing: 0.12em; text-transform: uppercase; opacity: 0.55; color: var(--paper); border-top: 1px solid rgba(255,255,255,0.2); padding-top: 14px; width: 100%;">dga.gov</div>
+        </div>
+      </div>
+
+      <!-- Notebook -->
+      <div class="merch-card" style="background: var(--gray);">
+        <span class="tag">B — Notebook</span>
+        <div class="notebook-mock">
+          <div class="top">
+            <span class="dga-logo size-s on-dark"><svg><use href="#dga-logo"/></svg></span>
+          </div>
+          <div class="bot">DGA · Notebook<br>A5 / 192 pp</div>
+        </div>
+      </div>
+
+      <!-- Pen -->
+      <div class="merch-card" style="background: var(--gray-2);">
+        <span class="tag">C — Pen</span>
+        <div style="width: 80%; display: flex; align-items: center; justify-content: center;">
+          <div class="pen-mock">
+            <div class="clip"></div>
+            <div class="ring"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tote -->
+      <div class="merch-card" style="background: linear-gradient(135deg, #d8d9da, #e8e9ea);">
+        <span class="tag">D — Tote</span>
+        <div class="tote-mock">
+          <span class="dga-logo size-m"><svg><use href="#dga-logo"/></svg></span>
+        </div>
+      </div>
+
+      <!-- Lanyard / badge -->
+      <div class="merch-card" style="background: var(--gray);">
+        <span class="tag">E — Lanyard</span>
+        <div class="lanyard-mock">
+          <div class="strap"></div>
+          <div class="card">
+            <span class="dga-logo size-s"><svg><use href="#dga-logo"/></svg></span>
+            <div class="name">N. Tabidze</div>
+            <div class="role">Director · Digital Services</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- secondary merch row -->
+    <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; margin-top: 24px;">
+      <div class="merch-card" style="background: var(--gray-2); aspect-ratio: 1.2; min-height: 240px;">
+        <span class="tag">F — Mug</span>
+        <svg class="mug-svg" viewBox="0 0 200 160" xmlns="http://www.w3.org/2000/svg">
+          <rect x="30" y="20" width="110" height="130" rx="6" fill="#09114C"/>
+          <path d="M140 50 Q175 50 175 85 Q175 120 140 120" fill="none" stroke="#09114C" stroke-width="10"/>
+          <g transform="translate(60 70) scale(0.5)">
+            <use href="#dga-logo" width="89" height="90"/>
+          </g>
+          <rect x="30" y="20" width="110" height="130" rx="6" fill="url(#mug-shine)" opacity="0.15"/>
+          <defs><linearGradient id="mug-shine" x1="0" x2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient></defs>
+        </svg>
+      </div>
+      <div class="merch-card" style="background: var(--paper-2); aspect-ratio: 1.2; min-height: 240px; padding: 24px;">
+        <span class="tag">G — Stickers</span>
+        <div class="sticker-mock">
+          <div class="sticker s-navy"><span class="dga-logo on-dark"><svg><use href="#dga-logo"/></svg></span></div>
+          <div class="sticker s-paper"><span class="dga-logo"><svg><use href="#dga-logo"/></svg></span></div>
+          <div class="sticker s-accent"><span class="dga-logo mono-black"><svg><use href="#dga-logo"/></svg></span></div>
+          <div class="sticker s-rect s-paper"><span class="dga-logo"><svg><use href="#dga-logo"/></svg></span></div>
+          <div class="sticker s-rect s-navy"><span class="dga-logo on-dark"><svg><use href="#dga-logo"/></svg></span></div>
+          <div class="sticker s-rect s-black"><span class="dga-logo mono-white"><svg><use href="#dga-logo"/></svg></span></div>
+        </div>
+      </div>
+      <div class="merch-card" style="background: var(--gray); aspect-ratio: 1.2; min-height: 240px;">
+        <span class="tag">H — T-shirt</span>
+        <svg class="shirt-svg" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+          <path d="M70 20 L100 35 L130 20 L175 45 L160 80 L140 70 L140 185 L60 185 L60 70 L40 80 L25 45 Z" fill="#09114C"/>
+          <path d="M85 25 Q100 45 115 25" fill="none" stroke="#050a30" stroke-width="2"/>
+          <g transform="translate(78 95) scale(0.5)">
+            <use href="#dga-logo" width="89" height="90" style="--logo-color: #F4F4F2;"/>
+          </g>
+        </svg>
+      </div>
+      <div class="merch-card" style="background: var(--ink); aspect-ratio: 1.2; min-height: 240px;">
+        <span class="tag" style="color: var(--paper);">I — Patch</span>
+        <div style="width: 55%; aspect-ratio: 1; background: var(--navy); border-radius: 50%; display: grid; place-items: center; box-shadow: 0 20px 40px -20px rgba(0,0,0,0.6); border: 4px solid var(--accent); position: relative;">
+          <span class="dga-logo on-dark" style="font-size: 64px;"><svg><use href="#dga-logo"/></svg></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 11 — WEB & SIGNAGE -->
+  <section class="sec">
+    <div class="sec-tag"><span class="num"><b>11</b> · Web &amp; signage</span><span>6.3 — Digital &amp; environmental</span></div>
+    <div class="sec-head">
+      <h2>Digital &amp;<br>environment.</h2>
+      <p class="lede">Where the brand meets the public — websites, dashboards, and the front of buildings. Hold to the same restraint: one anchor color, one accent, deep negative space.</p>
+    </div>
+    <div class="apps">
+      <div class="app-card" style="padding: 24px; min-height: 380px;">
+        <span class="tag">A — Web</span>
+        <div class="web-mock">
+          <div class="browser"><div class="dot"></div><div class="dot"></div><div class="dot"></div><div class="url">dga.gov</div></div>
+          <div class="nav">
+            <span class="dga-logo" style="font-size: 22px;"><svg><use href="#dga-logo"/></svg></span>
+            <div class="links"><span>Services</span><span>Programs</span><span>About</span><span>Contact</span></div>
+          </div>
+          <div class="hero-w">
+            <h3>Modernizing public services.</h3>
+            <p>Digital infrastructure for trusted institutions.</p>
+          </div>
+        </div>
+      </div>
+      <div class="app-card" style="padding: 24px; min-height: 380px;">
+        <span class="tag">B — Building signage</span>
+        <div class="signage">
+          <span class="dga-logo size-m on-dark"><svg><use href="#dga-logo"/></svg></span>
+          <div class="building">Rustaveli Ave.<br>Building 8<br>Floor 3</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CLOSING -->
+  <section class="closing">
+    <div class="sub">— End of brand book —</div>
+    <h2>Built once.<br><em>Used everywhere.</em></h2>
+    <span class="dga-logo size-l on-dark" style="font-size: 96px; margin-top: 32px;"><svg><use href="#dga-logo"/></svg></span>
+    <div class="info">
+      <div class="row"><span>Document</span><span>DGA-BB-01 · v1.0</span></div>
+      <div class="row"><span>Brand contact</span><span>brand@dga.gov</span></div>
+      <div class="row"><span>Issued</span><span>April 2026</span></div>
+    </div>
+  </section>
+
+</div>
+
+<div id="tweaks-root"></div>
+
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+
+<script type="text/babel" src="tweaks-panel.jsx"></script>
+
+<script type="text/babel">
+const { useEffect } = React;
+const { TweaksPanel, useTweaks, TweakSection, TweakColor, TweakSelect, TweakButton } = window;
+
+function applyTweaks(t) {
+  const root = document.documentElement;
+  root.style.setProperty('--navy', t.navy);
+  root.style.setProperty('--gray', t.gray);
+  root.style.setProperty('--ink', t.ink);
+  root.style.setProperty('--paper', t.paper);
+  root.style.setProperty('--accent', t.accent);
+  root.style.setProperty('--display', `'${t.displayFont}', sans-serif`);
+  root.style.setProperty('--mono', `'${t.monoFont}', monospace`);
+}
+
+const FONT_LINKS = {
+  'Inter': 'Inter:wght@400;500;600;700',
+  'Space Grotesk': 'Space+Grotesk:wght@400;500;600;700',
+  'Manrope': 'Manrope:wght@400;500;600;700',
+  'Archivo': 'Archivo:wght@400;500;600;700',
+  'DM Sans': 'DM+Sans:wght@400;500;600;700',
+  'IBM Plex Sans': 'IBM+Plex+Sans:wght@400;500;600;700',
+  'IBM Plex Mono': 'IBM+Plex+Mono:wght@400;500',
+  'JetBrains Mono': 'JetBrains+Mono:wght@400;500',
+  'Space Mono': 'Space+Mono:wght@400;700',
+};
+function loadFont(name) {
+  const spec = FONT_LINKS[name];
+  if (!spec) return;
+  const id = 'font-' + name.replace(/\s+/g, '-');
+  if (document.getElementById(id)) return;
+  const link = document.createElement('link');
+  link.id = id; link.rel = 'stylesheet';
+  link.href = `https://fonts.googleapis.com/css2?family=${spec}&display=swap`;
+  document.head.appendChild(link);
+}
+
+function App() {
+  const [tweaks, setTweak] = useTweaks(window.TWEAKS_DEFAULTS);
+  useEffect(() => { applyTweaks(tweaks); }, [tweaks]);
+  useEffect(() => { loadFont(tweaks.displayFont); loadFont(tweaks.monoFont); }, [tweaks.displayFont, tweaks.monoFont]);
+
+  return (
+    <TweaksPanel title="Tweaks" defaultOpen={false}>
+      <TweakSection title="Color">
+        <TweakColor label="Navy (primary)" value={tweaks.navy} onChange={v => setTweak('navy', v)} />
+        <TweakColor label="Accent (orange)" value={tweaks.accent} onChange={v => setTweak('accent', v)} />
+        <TweakColor label="Gray" value={tweaks.gray} onChange={v => setTweak('gray', v)} />
+        <TweakColor label="Ink (black)" value={tweaks.ink} onChange={v => setTweak('ink', v)} />
+        <TweakColor label="Paper (background)" value={tweaks.paper} onChange={v => setTweak('paper', v)} />
+      </TweakSection>
+      <TweakSection title="Typography">
+        <TweakSelect label="Display font" value={tweaks.displayFont} options={['Inter', 'Space Grotesk', 'Manrope', 'Archivo', 'DM Sans', 'IBM Plex Sans']} onChange={v => setTweak('displayFont', v)} />
+        <TweakSelect label="Mono font" value={tweaks.monoFont} options={['IBM Plex Mono', 'JetBrains Mono', 'Space Mono']} onChange={v => setTweak('monoFont', v)} />
+      </TweakSection>
+      <TweakSection title="Quick presets">
+        <TweakButton label="Default · Navy + Orange"  onClick={() => setTweak({ navy: '#09114C', gray: '#D1D3D4', ink: '#000000', paper: '#F4F4F2', accent: '#FFAC55' })} />
+        <TweakButton label="Forest · Civic"           onClick={() => setTweak({ navy: '#1B3A2E', gray: '#C9CDC4', ink: '#0A0F0B', paper: '#F2F2EC', accent: '#E8B45C' })} />
+        <TweakButton label="Oxblood · Heritage"       onClick={() => setTweak({ navy: '#4A0F1B', gray: '#D4CCC9', ink: '#1A0A0E', paper: '#F4EFEA', accent: '#D4A574' })} />
+        <TweakButton label="Graphite · Modern"        onClick={() => setTweak({ navy: '#1F2330', gray: '#CFD2D6', ink: '#000000', paper: '#EFEFEC', accent: '#FF7A45' })} />
+      </TweakSection>
+    </TweaksPanel>
+  );
+}
+
+ReactDOM.createRoot(document.getElementById('tweaks-root')).render(<App />);
+</script>
+
+</body>
+</html>
