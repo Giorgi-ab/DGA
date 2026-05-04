@@ -1,0 +1,101 @@
+/* ── CTA / CONTACT ── */
+.cta {
+  background: var(--ink);
+  color: var(--paper);
+  padding: 64px 32px;
+  border-top: 1px solid var(--ink);
+  position: relative;
+  overflow: hidden;
+}
+.cta::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(800px 400px at 80% 20%, #1A2680 0%, transparent 60%),
+    radial-gradient(600px 300px at 10% 90%, #1A2680 0%, transparent 60%);
+  opacity: 0.6;
+}
+.cta-inner {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+  align-items: end;
+}
+.cta h2 {
+  font-family: "Instrument Serif", serif;
+  font-weight: 400;
+  font-size: clamp(48px, 7vw, 108px);
+  line-height: 0.92;
+  letter-spacing: -0.025em;
+}
+.cta h2 .it { opacity: 0.55; }
+.cta h2 .red { color: var(--accent); }
+.cta .right { display: flex; flex-direction: column; gap: 18px; align-items: flex-start; }
+.cta .right p { font-size: 15px; line-height: 1.6; color: #ffffffcc; max-width: 42ch; }
+.cta .right .btns { display: flex; gap: 10px; }
+.cta .btn { border-color: var(--paper); color: var(--paper); }
+.cta .btn:hover { background: var(--paper); color: var(--ink); }
+.cta .btn.solid { background: var(--paper); color: var(--ink); }
+.cta .btn.solid:hover { background: #fff; }
+
+.cta-meta {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+  margin-top: 80px;
+  padding-top: 24px;
+  border-top: 1px solid #ffffff22;
+}
+.cta-meta .col h5 {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 10px;
+  color: #ffffff80;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+.cta-meta .col p { font-size: 14px; color: var(--paper); line-height: 1.5; }
+.cta-meta .col a { color: var(--paper); border-bottom: 1px solid #ffffff44; }
+
+/* ── WORDMARK ── */
+.wordmark {
+  border-top: 1px solid var(--rule);
+  overflow: hidden;
+  font-family: "Instrument Serif", serif;
+  line-height: 0.85;
+  letter-spacing: -0.04em;
+  font-size: clamp(80px, 18vw, 260px);
+  color: var(--ink);
+  padding: 24px 32px 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+}
+.wordmark .geo {
+  font-size: 0.4em;
+  color: var(--gray-2);
+  font-style: italic;
+  padding-bottom: 14px;
+  max-width: 32ch;
+  line-height: 1.2;
+}
+
+/* ── FOOTER ── */
+footer {
+  background: var(--paper);
+  padding: 32px;
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  border-top: 1px solid var(--rule);
+  font-family: "JetBrains Mono", monospace;
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--gray-2);
+}
+footer .c { text-align: center; }
+footer .r { text-align: right; }

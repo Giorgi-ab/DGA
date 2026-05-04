@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Digital Governance Agency — We develop digital governance</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/nav.css">
+  <link rel="stylesheet" href="css/hero.css">
+  <link rel="stylesheet" href="css/sections.css">
+  <link rel="stylesheet" href="css/cta.css">
+  <link rel="stylesheet" href="css/responsive.css">
+
+  <!-- React + Babel (for the 3D network artwork) -->
+  <script src="https://unpkg.com/react@18.3.1/umd/react.production.min.js" crossorigin></script>
+  <script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.production.min.js" crossorigin></script>
+  <script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" crossorigin></script>
+</head>
+<body>
+
+<!-- DOC BAR -->
+<div class="docbar">
+  <div class="l mono">
+    <span class="dot"></span>
+    <span>DGA / Brand &amp; Practice</span>
+    <span style="color:var(--ink)">v 26.04</span>
+  </div>
+  <div class="c mono">
+    <span>↳ ჩვენ ვავითარებთ ციფრულ მმართველობას</span>
+  </div>
+  <div class="r mono">
+    <span>Tbilisi · Washington D.C. · Tallinn</span>
+    <span style="color:var(--ink)">— OPEN</span>
+  </div>
+</div>
+
+<!-- PRIMARY NAV -->
+<nav class="primary">
+  <div class="logo">
+    <div class="logo-mark">D</div>
+    <div>
+      <div class="logo-name">Digital Governance Agency</div>
+      <span class="logo-sub">Public Sector Software · Est. 2014</span>
+    </div>
+  </div>
+  <ul>
+    <li><a href="#capabilities">Capabilities</a></li>
+    <li><a href="#work">Engagements</a></li>
+    <li><a href="#index">Index</a></li>
+    <li><a href="#trust">Compliance</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <div class="right">
+    <span class="lang"><b>EN</b> / GE</span>
+    <a href="#contact" class="btn solid">Request a brief <span class="arr">↗</span></a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg">
+    <div id="network-mount"></div>
+  </div>
+
+  <span class="page-tag">Cover · 01.0</span>
+
+  <div class="hero-top">
+    <div class="lead">
+      <span class="dot"></span>
+      <span><b>0 / 1</b> — Brief</span>
+      <span style="color:var(--ink)">— A software studio for the public sector</span>
+    </div>
+    <div class="lead-r">
+      We design, build, and operate the digital systems<br>
+      that governments depend on — quietly, and at scale.
+    </div>
+  </div>
+
+  <div class="hero-title">
+    <h1>
+      We develop<br>
+      <span class="it">digital</span> governance<span class="red">.</span>
+    </h1>
+  </div>
+
+  <div class="hero-meta">
+    <div class="col">
+      <h4>01 / Practice</h4>
+      <p>A bilingual, security-cleared software practice partnering with ministries, agencies, and city offices on services that millions of citizens use.</p>
+    </div>
+    <div class="col">
+      <h4>02 / Engagement</h4>
+      <p>From discovery and policy translation to production engineering and 24/7 operations — delivered under fixed-price or framework-based contracts. We staff embedded squads or end-to-end delivery teams.</p>
+      <div class="ctas">
+        <a href="#contact" class="btn solid">Start a brief <span class="arr">↗</span></a>
+        <a href="#index" class="btn">View capabilities index</a>
+      </div>
+    </div>
+    <div class="col">
+      <h4>03 / Tagline (GE)</h4>
+      <p class="geo">„ჩვენ ვავითარებთ<br>ციფრულ მმართველობას."</p>
+    </div>
+  </div>
+</section>
+
+<!-- VISUAL BAND -->
+<section style="padding:0">
+  <div class="visband">
+    <div class="vb-cell vb-1">
+      <div class="lbl">Fig 1.1 / Palette</div>
+      <div class="lbl r">3 colors</div>
+      <div class="swatches">
+        <div class="sw s1"><span class="h">DGA Blue</span>#09114C<br>PMS 281 C</div>
+        <div class="sw s2"><span class="h">Black</span>#000000<br>PMS Black</div>
+        <div class="sw s3"><span class="h">Gray</span>#D1D3D4<br>PMS 427 C</div>
+      </div>
+    </div>
+    <div class="vb-cell vb-2">
+      <span class="corner tl">Fig 1.2 · Mark — Primary lockup</span>
+      <span class="corner tr">Cleared · Public</span>
+      <div class="mark">
+        <span class="glyph">D</span>
+        <span class="badge">✓</span>
+      </div>
+      <span class="corner bl">x = 24px</span>
+      <span class="corner br">v 1.0 / 26.04</span>
+    </div>
+    <div class="vb-cell vb-3">
+      <div class="lbl">Fig 1.3 / Topology — Edge tiers</div>
+      <div class="lbl r">3 tiers</div>
+      <div class="grid-lines"></div>
+      <div class="wire-wrap" id="wire-mount"></div>
+    </div>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee">
+  <div class="track">
+    <span>
+      Ministry of Justice <span class="ast">✶</span>
+      Revenue Service <span class="ast">✶</span>
+      Public Service Hall <span class="ast">✶</span>
+      State Audit Office <span class="ast">✶</span>
+      Tbilisi City Hall <span class="ast">✶</span>
+      Civil Registry <span class="ast">✶</span>
+      Ministry of Internal Affairs <span class="ast">✶</span>
+      Ministry of Justice <span class="ast">✶</span>
+      Revenue Service <span class="ast">✶</span>
+      Public Service Hall <span class="ast">✶</span>
+      State Audit Office <span class="ast">✶</span>
+      Tbilisi City Hall <span class="ast">✶</span>
+      Civil Registry <span class="ast">✶</span>
+      Ministry of Internal Affairs <span class="ast">✶</span>
+    </span>
+  </div>
+</div>
+
+<!-- CAPABILITIES -->
+<section id="capabilities" class="caps">
+  <span class="page-tag">Capabilities · 02.1</span>
+  <div class="section-head">
+    <div class="num">§ 02 / Capabilities</div>
+    <h2>What we deliver, end-to-end.</h2>
+    <div class="meta">04 disciplines · 1 team</div>
+  </div>
+  <div class="cap-grid">
+    <div class="cap">
+      <span class="num">02.1</span>
+      <h3>Service<br>design</h3>
+      <p>Discovery, user research, and policy-to-product translation for high-volume citizen services.</p>
+      <span class="arrow">Read note <span>→</span></span>
+    </div>
+    <div class="cap">
+      <span class="num">02.2</span>
+      <h3>Platform<br>engineering</h3>
+      <p>Cloud-native, on-prem, and air-gapped delivery. Identity, payments, registries, case management.</p>
+      <span class="arrow">Read note <span>→</span></span>
+    </div>
+    <div class="cap">
+      <span class="num">02.3</span>
+      <h3>Data &amp;<br>interop</h3>
+      <p>Inter-agency data exchange, X-Road style buses, analytics, and machine-readable reporting.</p>
+      <span class="arrow">Read note <span>→</span></span>
+    </div>
+    <div class="cap">
+      <span class="num">02.4</span>
+      <h3>Secure<br>operations</h3>
+      <p>SRE, incident response, and ATO-aligned operations for systems classified up to RESTRICTED.</p>
+      <span class="arrow">Read note <span>→</span></span>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURED CASE -->
+<section id="work" class="case">
+  <span class="page-tag">Engagement · 03.1</span>
+  <div class="section-head">
+    <div class="num">§ 03 / Featured engagement</div>
+    <h2>Inside a live program.</h2>
+    <div class="meta">National Tax Portal · 24 mo</div>
+  </div>
+
+  <div class="case-card">
+    <div class="case-text">
+      <div class="body">
+        <div class="label">
+          <span class="dot" style="background:var(--accent)"></span>
+          Featured · Case 03.1
+        </div>
+        <h3>Modernising the national tax filing portal for 1.4M taxpayers.</h3>
+        <p>A 24-month, multi-track program delivered with the Revenue Service: a new identity layer, an event-driven filing engine, and a redesigned citizen-facing portal — all rolled out without a single hour of unplanned downtime during the spring filing window.</p>
+      </div>
+      <div>
+        <div class="stats">
+          <div class="s">
+            <div class="v">98<sup>%</sup></div>
+            <div class="l">Filings on first try</div>
+          </div>
+          <div class="s">
+            <div class="v">1.4<sup>M</sup></div>
+            <div class="l">Active taxpayers</div>
+          </div>
+          <div class="s">
+            <div class="v">12<sup>×</sup></div>
+            <div class="l">Faster settlement</div>
+          </div>
+        </div>
+        <div class="meta" style="margin-top:20px">
+          <span>Client · Revenue Service</span>
+          <span>2023 — 2025</span>
+        </div>
+      </div>
+    </div>
+    <div class="case-vis">
+      <div class="corner">
+        <span>Fig 03.1 · System map</span>
+        <span>RESTRICTED — for client review</span>
+      </div>
+      <div class="center">
+        <div class="scenes" id="scenes"></div>
+      </div>
+      <div class="ribbon">
+        <div>
+          <div class="b">Engagement</div>
+          <div class="t">National Tax Portal · v3</div>
+        </div>
+        <div style="text-align:right">
+          <div class="b">Status</div>
+          <div class="t" style="color:#9DE0B7">Operating</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICE INDEX -->
+<section id="index" class="index">
+  <span class="page-tag">Index · 04.0</span>
+  <div class="section-head">
+    <div class="num">§ 04 / Service index</div>
+    <h2>An A–Z of what we ship.</h2>
+    <div class="meta">06 of 18 listed</div>
+  </div>
+  <div>
+    <a class="idx" href="#">
+      <div class="num">04.01</div>
+      <div class="name">Citizen identity</div>
+      <div class="desc">Federated, biometric and credential-based identity for resident-facing services. eIDAS &amp; ISO/IEC 29115 aligned.</div>
+      <div class="meta">2014 — present</div>
+      <div class="arr">↗</div>
+    </a>
+    <a class="idx" href="#">
+      <div class="num">04.02</div>
+      <div class="name">Public registries</div>
+      <div class="desc">Cadastre, civil, business and vehicle registries. Event-sourced, blockchain-anchored audit trails.</div>
+      <div class="meta">2016 — present</div>
+      <div class="arr">↗</div>
+    </a>
+    <a class="idx" href="#">
+      <div class="num">04.03</div>
+      <div class="name">Inter-agency data exchange</div>
+      <div class="desc">X-Road compatible bus, signed messages, machine-readable consent ledgers.</div>
+      <div class="meta">2018 — present</div>
+      <div class="arr">↗</div>
+    </a>
+    <a class="idx" href="#">
+      <div class="num">04.04</div>
+      <div class="name">Case management</div>
+      <div class="desc">Adjudication, licensing, benefits and grants — workflow engines built for caseworkers, not analysts.</div>
+      <div class="meta">2017 — present</div>
+      <div class="arr">↗</div>
+    </a>
+    <a class="idx" href="#">
+      <div class="num">04.05</div>
+      <div class="name">GovPay &amp; treasury</div>
+      <div class="desc">Real-time settlement integrations, refunds, chargebacks, and reconciliation against state ledger.</div>
+      <div class="meta">2020 — present</div>
+      <div class="arr">↗</div>
+    </a>
+    <a class="idx" href="#">
+      <div class="num">04.06</div>
+      <div class="name">Secure operations</div>
+      <div class="desc">24/7 SRE, incident command, and continuity exercises for RESTRICTED-classed environments.</div>
+      <div class="meta">2019 — present</div>
+      <div class="arr">↗</div>
+    </a>
+  </div>
+</section>
+
+<!-- STATS -->
+<section style="padding:0">
+  <span class="page-tag" style="top:14px">Receipts · 05.0</span>
+  <div class="section-head" style="padding-left:32px;padding-right:32px">
+    <div class="num">§ 05 / Receipts</div>
+    <h2>Eleven years on the contract.</h2>
+    <div class="meta">As of Q1 / 2026</div>
+  </div>
+  <div class="stats-band">
+    <div class="s">
+      <div class="v">42<sup>+</sup></div>
+      <div class="l">Programs delivered</div>
+      <div class="d">Across 11 ministries and 6 municipalities since 2014.</div>
+    </div>
+    <div class="s">
+      <div class="v">3.2<sup>M</sup></div>
+      <div class="l">Citizens served daily</div>
+      <div class="d">Combined daily active users on systems we operate.</div>
+    </div>
+    <div class="s">
+      <div class="v">99.98<sup>%</sup></div>
+      <div class="l">Uptime, rolling 24 mo</div>
+      <div class="d">Across all production environments under our SRE.</div>
+    </div>
+    <div class="s">
+      <div class="v">0</div>
+      <div class="l">Confirmed data breaches</div>
+      <div class="d">Independently audited; full disclosure on request.</div>
+    </div>
+  </div>
+</section>
+
+<!-- COMPLIANCE -->
+<section id="trust" style="padding:0">
+  <span class="page-tag" style="top:14px">Trust &amp; compliance · 06.0</span>
+  <div class="section-head" style="padding-left:32px;padding-right:32px">
+    <div class="num">§ 06 / Trust &amp; compliance</div>
+    <h2>Cleared to operate.</h2>
+    <div class="meta">06 active certifications</div>
+  </div>
+  <div class="comp">
+    <div class="left">
+      <h3>The boring,<br>load-bearing parts.</h3>
+      <p>Public-sector software lives or dies on what gets audited, not what gets shipped. Our practice is structured around the certifications, controls, and clearances our clients are required to demand — and we maintain them as production assets, not marketing copy.</p>
+      <p style="margin-top:18px">Full audit trail and SOA available under NDA.</p>
+    </div>
+    <div class="right">
+      <div class="b">
+        <div class="seal">Iso</div>
+        <div><div class="nm">ISO/IEC 27001</div><div class="sub">Issued · 2017 / Renewed 2025</div></div>
+      </div>
+      <div class="b">
+        <div class="seal">SOC</div>
+        <div><div class="nm">SOC 2 Type II</div><div class="sub">Annual · current</div></div>
+      </div>
+      <div class="b">
+        <div class="seal">EU</div>
+        <div><div class="nm">eIDAS QTSP</div><div class="sub">Listed · trust list</div></div>
+      </div>
+      <div class="b">
+        <div class="seal">FR</div>
+        <div><div class="nm">FedRAMP Moderate</div><div class="sub">Authorisation · in process</div></div>
+      </div>
+      <div class="b">
+        <div class="seal">G</div>
+        <div><div class="nm">GDPR &amp; LGPD</div><div class="sub">DPO on retainer</div></div>
+      </div>
+      <div class="b">
+        <div class="seal">SC</div>
+        <div><div class="nm">Personnel · SC cleared</div><div class="sub">Vetted core team</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section class="process">
+  <span class="page-tag">Process · 07.0</span>
+  <div class="section-head">
+    <div class="num">§ 07 / Engagement process</div>
+    <h2>From mandate to operations.</h2>
+    <div class="meta">04 phases</div>
+  </div>
+  <div class="proc-grid">
+    <div class="step">
+      <div class="n">01<sup>/04</sup></div>
+      <h4>Discovery &amp; mandate</h4>
+      <p>Six weeks of stakeholder interviews, statute review, and constraint mapping. Output: a signed mandate brief.</p>
+    </div>
+    <div class="step">
+      <div class="n">02<sup>/04</sup></div>
+      <h4>Prototype &amp; pilot</h4>
+      <p>A working pilot in a contained jurisdiction or cohort, with measurable success criteria agreed up front.</p>
+    </div>
+    <div class="step">
+      <div class="n">03<sup>/04</sup></div>
+      <h4>Build &amp; certify</h4>
+      <p>Full delivery against a fixed scope, with independent audits running in parallel — not after launch.</p>
+    </div>
+    <div class="step">
+      <div class="n">04<sup>/04</sup></div>
+      <h4>Operate &amp; transfer</h4>
+      <p>We run it for as long as you need us to, then hand it back with documentation built for inheritors.</p>
+    </div>
+  </div>
+</section>
+
+<!-- QUOTE -->
+<section class="quote">
+  <span class="page-tag">Voice · 08.1</span>
+  <div class="quote-grid">
+    <div class="l">
+      <div>§ 08 / Voice</div>
+      <div style="margin-top:6px">Client testimony</div>
+    </div>
+    <blockquote>
+      "DGA reads the legislation before they open the laptop.
+      <span class="it">That, more than anything, is why our portal launched on time and stayed up through the filing peak."</span>
+    </blockquote>
+    <div class="att">
+      <div class="nm">N. Beridze</div>
+      <div class="role">Deputy CIO, Revenue Service</div>
+      <div class="role" style="margin-top:14px;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.08em;text-transform:uppercase">Reference · on file</div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA / CONTACT -->
+<section id="contact" class="cta">
+  <div class="cta-inner">
+    <div>
+      <h2>Have a<br>mandate<span class="red">?</span><br><span class="it">Let's open<br>a brief.</span></h2>
+    </div>
+    <div class="right">
+      <p>Send us the scope, the statute, or just the problem. We respond within two business days with a one-page read of what we'd recommend — and whether we're the right team to deliver it.</p>
+      <div class="btns">
+        <a href="mailto:brief@dga.gov.ge" class="btn solid">brief@dga.gov.ge <span class="arr">↗</span></a>
+        <a href="#" class="btn">Procurement framework</a>
+      </div>
+    </div>
+  </div>
+  <div class="cta-meta">
+    <div class="col">
+      <h5>Tbilisi · HQ</h5>
+      <p>4 Freedom Square<br>0105, Tbilisi, Georgia</p>
+    </div>
+    <div class="col">
+      <h5>Washington D.C.</h5>
+      <p>1100 H Street NW<br>Suite 540, DC 20005</p>
+    </div>
+    <div class="col">
+      <h5>Tallinn</h5>
+      <p>Tartu mnt 80<br>10115, Tallinn, EE</p>
+    </div>
+    <div class="col">
+      <h5>General</h5>
+      <p>
+        <a href="tel:+995322000014">+995 32 2 00 00 14</a><br>
+        <a href="mailto:hello@dga.gov.ge">hello@dga.gov.ge</a>
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- WORDMARK -->
+<div class="wordmark">
+  <div>D.G.A.<sup style="font-size:.18em;font-family:'JetBrains Mono',monospace;color:var(--accent);vertical-align:top;letter-spacing:.06em">®</sup></div>
+  <div class="geo">ჩვენ ვავითარებთ<br>ციფრულ მმართველობას</div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="l">© 2014 — 2026 Digital Governance Agency LLC</div>
+  <div class="c">Document v 26.04 · Brand &amp; Practice</div>
+  <div class="r">Privacy · Procurement · Press</div>
+</footer>
+
+<script type="text/babel" src="network-artwork.jsx"></script>
+<script src="js/main.js"></script>
+
+</body>
+</html>
